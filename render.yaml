@@ -1,0 +1,39 @@
+services:
+  - type: web
+    name: madoka
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false
+      - key: DIRECT_URL
+        sync: false
+      - key: OWNER_NUMBER
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: QR_KEY
+        generateValue: true
+      - key: PUBLIC_URL
+        sync: false
+      - key: PAIRING_NUMBER
+        sync: false
+      - key: OPENROUTER_API_KEY
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: MONIEPOINT_ACCOUNT_NAME
+        sync: false
+      - key: MONIEPOINT_ACCOUNT_NUMBER
+        sync: false

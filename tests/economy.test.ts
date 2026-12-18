@@ -1,0 +1,14 @@
+import { test } from 'node:test'; import assert from 'node:assert/strict';
+import { boot, J, uidOf } from './helpers.ts';
+import { transfer, credit, debit, wallet } from '../src/engine/core.ts';
+const two = async () => { const b = await boot(); await b.say('.register Alice female', J(1)); await b.say('.register Bob male', J(2)); return { b, a: await uidOf(b, 'Alice'), c: await uidOf(b, 'Bob') }; };
+test('start balance 1000 BTG and ledger entry', async () => { const { b, a } = await two(); assert.equal((await wallet(b.env(), a)).balance, 1000); assert.equal(Number((await b.db.get('SELECT COUNT(*) AS c FROM ledger WHERE user_id=?', [a]))!.c), 1); });
+test('transfer moves exactly the amount; no overdraft; no negatives', async () => {
+  const { b, a, c } = await two(); await b.say('.transfer @Bob 400', J(1), { mentions: [{ jid: J(2), name: 'Bob', userId: c }] }); assert.equal((await wallet(b.env(), a)).balance, 600); assert.equal((await wallet(b.env(), c)).balance, 1400);
+  await assert.rejects(transfer(b.env(), a, c, 9999, 't')); assert.equal((await wallet(b.env(), a)).balance, 600); await assert.rejects(async () => credit(b.env(), a, -5, 'x')); await assert.rejects(async () => debit(b.env(), a, 0, 'x'));
+});
+test('duplicate idempotency key is applied once', async () => { const { b, a } = await two(); await credit(b.env(), a, 50, 'bonus', { idem: 'k1' }); await credit(b.env(), a, 50, 'bonus', { idem: 'k1' }).catch(() => {}); assert.equal((await wallet(b.env(), a)).balance, 1050); });
+test('concurrent debits cannot overspend', async () => { const { b, a } = await two(); const r = await Promise.allSettled(Array.from({ length: 8 }, () => debit(b.env(), a, 300, 'race'))); assert.equal(r.filter(x => x.status === 'fulfilled').length, 3); assert.equal((await wallet(b.env(), a)).balance, 100); });
+test('bank deposit/withdraw and loan/repay', async () => { const { b, a } = await two(); await b.say('.deposit 500', J(1)); let w = await wallet(b.env(), a); assert.equal(w.balance, 500); assert.equal(w.bank, 500); await b.say('.withdraw 200', J(1)); w = await wallet(b.env(), a); assert.equal(w.bank, 300); await b.say('.loan 1000', J(1)); w = await wallet(b.env(), a); assert.equal(w.debt, 1100); await b.say('.repay 1100', J(1)); assert.equal((await wallet(b.env(), a)).debt, 0); });
+test('daily reward cannot be claimed twice', async () => { const { b } = await two(); assert.match(await b.say('.daily', J(1)), /Daily reward/); assert.match(await b.say('.daily', J(1)), /⏳|cooldown|already|wait/i); });
+test('BTG→NGN is display only: no cash withdrawal command exists', async () => { const { registry } = await import('../src/commands/run.ts'); assert.ok(!registry().all.some(c => /cashwithdraw|payout|bank.?transfer/i.test(c.name))); assert.equal(Number((await (await boot()).db.get('SELECT COUNT(*) AS c FROM payouts'))!.c), 0); });

@@ -1,0 +1,1035 @@
+[
+ {
+  "title": "ᴍᴀɪɴ sʏsᴛᴇᴍ",
+  "plain": "main system",
+  "cmds": [
+   "menu",
+   "help",
+   "ping",
+   "alive",
+   "uptime",
+   "version",
+   "owner",
+   "website",
+   "support",
+   "link",
+   "myid",
+   "gcid",
+   "afk",
+   "register",
+   "creator",
+   "architect",
+   "whoami",
+   "guide",
+   "howto",
+   "rps",
+   "rate"
+  ]
+ },
+ {
+  "title": "ᴘʟᴀʏᴇʀ ᴘʀᴏғɪʟᴇ",
+  "plain": "player profile",
+  "cmds": [
+   "profile",
+   "stats",
+   "exp",
+   "rank",
+   "skillcheck",
+   "achievements",
+   "balance",
+   "bal",
+   "tx",
+   "titles",
+   "hierarchy",
+   "title",
+   "settitle",
+   "country",
+   "setcountry",
+   "nationalboard",
+   "gender",
+   "wrapped"
+  ]
+ },
+ {
+  "title": "ᴘʟᴀʏᴇʀ ᴘʀᴏɢʀᴇssɪᴏɴ",
+  "plain": "player progression",
+  "cmds": [
+   "daily",
+   "weekly",
+   "claim",
+   "work",
+   "lb",
+   "hunterboard",
+   "pathways",
+   "pathway",
+   "choosepath",
+   "pathstatus",
+   "pathskills",
+   "pathlevel",
+   "pathleaderboard",
+   "affinity",
+   "affinities",
+   "setaffinity",
+   "class",
+   "classes",
+   "race",
+   "upgradeskill",
+   "allocate",
+   "mana",
+   "rest",
+   "power",
+   "news"
+  ]
+ },
+ {
+  "title": "ᴄᴏᴍʙᴀᴛ sʏsᴛᴇᴍ",
+  "plain": "combat system",
+  "cmds": [
+   "fight",
+   "pvp",
+   "pvp4",
+   "p",
+   "p4",
+   "ffa",
+   "pvpstats",
+   "pvprecord",
+   "pvplb",
+   "pvptop",
+   "duel",
+   "accept",
+   "decline",
+   "forfeit",
+   "retreat",
+   "fightstatus",
+   "punch",
+   "kick",
+   "slash",
+   "charge",
+   "counter",
+   "ultimate",
+   "finish",
+   "parry",
+   "dodge",
+   "block",
+   "dungeons",
+   "dungeon",
+   "enter",
+   "raid",
+   "survival",
+   "tower",
+   "explore",
+   "gates"
+  ]
+ },
+ {
+  "title": "sᴋɪʟʟs ᴀɴᴅ ᴀʙɪʟɪᴛɪᴇs",
+  "plain": "skills and abilities",
+  "cmds": [
+   "skills",
+   "skill",
+   "domain"
+  ]
+ },
+ {
+  "title": "🧿 sᴛᴀɴᴅs & sᴇʀᴜᴍs",
+  "plain": "🧿 stands & serums",
+  "cmds": [
+   "stands",
+   "buyserum",
+   "drink",
+   "mystand",
+   "mysterybox"
+  ]
+ },
+ {
+  "title": "🐾 ᴘᴏᴋᴇᴍᴏɴ ᴘᴄ",
+  "plain": "🐾 pokemon pc",
+  "cmds": [
+   "pc",
+   "pokemon",
+   "pokemain",
+   "pokerelease",
+   "poketrain",
+   "pokebattle"
+  ]
+ },
+ {
+  "title": "💞 sᴏᴜʟᴍᴀᴛᴇ sʏɴᴄ",
+  "plain": "💞 soulmate sync",
+  "cmds": [
+   "sm",
+   "smbreak",
+   "gender"
+  ]
+ },
+ {
+  "title": "🏰 ᴋɪɴɢᴅᴏᴍs",
+  "plain": "🏰 kingdoms",
+  "cmds": [
+   "createkingdom",
+   "kingdom",
+   "kingdoms",
+   "kjoin",
+   "kleave",
+   "setqueen",
+   "knight",
+   "unknight",
+   "kmembers",
+   "kdeposit",
+   "kwithdraw",
+   "kdisband"
+  ]
+ },
+ {
+  "title": "ɢᴜɪʟᴅ sʏsᴛᴇᴍ",
+  "plain": "guild system",
+  "cmds": [
+   "createguild",
+   "guilds",
+   "joinguild",
+   "leaveguild",
+   "guild",
+   "switchguild",
+   "guildinfo",
+   "glb",
+   "guildtop",
+   "guilddonate",
+   "guildbank",
+   "guildwithdraw",
+   "guildkick",
+   "guildwar"
+  ]
+ },
+ {
+  "title": "🎖️ ᴍᴀʀsʜᴀʟs",
+  "plain": "🎖️ marshals",
+  "cmds": [
+   "setmarshal",
+   "dismissmarshal",
+   "marshals"
+  ]
+ },
+ {
+  "title": "💸 ᴍᴏɴᴇʏ & ᴡᴏʀᴋ",
+  "plain": "💸 money & work",
+  "cmds": [
+   "transfer",
+   "tx",
+   "work",
+   "mine",
+   "wrapped"
+  ]
+ },
+ {
+  "title": "ᴏᴛʜᴇʀ — ᴇᴄᴏɴᴏᴍʏ ᴀɴᴅ ᴀʀᴍʏ",
+  "plain": "other — economy and army",
+  "cmds": [
+   "referral",
+   "refer",
+   "referrals",
+   "referralleaderboard",
+   "bank",
+   "deposit",
+   "withdraw",
+   "buy",
+   "loan",
+   "repay",
+   "debt",
+   "farm",
+   "fish",
+   "hunt",
+   "adoptpet",
+   "pet",
+   "feedpet",
+   "army",
+   "xm",
+   "armywar",
+   "armyboard",
+   "miners",
+   "collect",
+   "rob",
+   "buydungeon",
+   "wat",
+   "map",
+   "travel"
+  ]
+ },
+ {
+  "title": "ɪɴᴠᴇɴᴛᴏʀʏ ᴀɴᴅ ᴇǫᴜɪᴘᴍᴇɴᴛ",
+  "plain": "inventory and equipment",
+  "cmds": [
+   "inventory",
+   "equipment",
+   "weapons",
+   "buyweapon",
+   "equipweapon",
+   "sellweapon",
+   "shop",
+   "buyitem",
+   "use",
+   "minerals",
+   "dig",
+   "sell",
+   "forge",
+   "gear",
+   "artifacts",
+   "unequip",
+   "card",
+   "viewonce",
+   "cards",
+   "collection",
+   "cardinfo",
+   "upgradecard",
+   "givecard",
+   "cardtop",
+   "sellcard"
+  ]
+ },
+ {
+  "title": "🎰 ɢᴀᴍʙʟᴇ ɢᴄ",
+  "plain": "🎰 gamble gc",
+  "cmds": [
+   "gamblegc",
+   "buychips",
+   "cashout",
+   "chips",
+   "coinflip",
+   "dice",
+   "slots",
+   "blackjack",
+   "roulette",
+   "crash",
+   "wheel",
+   "poker",
+   "lottery",
+   "horserace",
+   "chiplb"
+  ]
+ },
+ {
+  "title": "ᴏᴛʜᴇʀ — ɢᴀᴍᴇs",
+  "plain": "other — games",
+  "cmds": [
+   "quiz",
+   "memory",
+   "gate",
+   "boss",
+   "guess",
+   "a",
+   "answer",
+   "chips",
+   "coinflip",
+   "dice",
+   "slots",
+   "gdice",
+   "roulette",
+   "wheel",
+   "crash",
+   "highlow",
+   "scratch",
+   "lottery",
+   "horserace",
+   "chiplb",
+   "blackjack",
+   "hit",
+   "stand",
+   "double",
+   "higher",
+   "lower",
+   "poker",
+   "minigames",
+   "shadowreflex",
+   "tap",
+   "runememory",
+   "dungeonquiz",
+   "gateescape",
+   "manasequence",
+   "bossquiz",
+   "dailychallenge",
+   "minigamelb",
+   "wordle",
+   "riddle",
+   "riddleanswer"
+  ]
+ },
+ {
+  "title": "ᴏᴛʜᴇʀ — ғᴜɴ ᴀɴᴅ ᴜᴛɪʟɪᴛʏ",
+  "plain": "other — fun and utility",
+  "cmds": [
+   "sm",
+   "ai",
+   "ask",
+   "sticker",
+   "roll",
+   "flip",
+   "8ball",
+   "pick",
+   "joke",
+   "fact",
+   "quote",
+   "lore",
+   "ship",
+   "calc",
+   "slap",
+   "pat",
+   "poke",
+   "bonk",
+   "yeet",
+   "highfive",
+   "wave",
+   "bite",
+   "feed",
+   "hug",
+   "tickle",
+   "sigma",
+   "alpha",
+   "beta",
+   "npc",
+   "baddie",
+   "cute",
+   "smart",
+   "dumb",
+   "lucky",
+   "unlucky",
+   "aura",
+   "rizz",
+   "simp",
+   "delulu",
+   "downbad",
+   "gay",
+   "les",
+   "trans",
+   "straight",
+   "truth",
+   "dare",
+   "wouldyourather",
+   "compliment",
+   "motivate",
+   "choose",
+   "reverse",
+   "mock",
+   "countdown",
+   "time",
+   "weather",
+   "pfp",
+   "toimage",
+   "character",
+   "lgbtqinfo"
+  ]
+ },
+ {
+  "title": "ᴍᴏɴᴀʀᴄʜ sʏsᴛᴇᴍ",
+  "plain": "monarch system",
+  "cmds": [
+   "monarch",
+   "monarchs",
+   "monarchinfo",
+   "monarchskills",
+   "monarchlearn",
+   "monarchpassives",
+   "monarchultimate",
+   "monarchstatus",
+   "monarchpower",
+   "monarchrank"
+  ]
+ },
+ {
+  "title": "ʀᴀᴋᴀɴ — ʙᴇᴀsᴛ ᴍᴏɴᴀʀᴄʜ",
+  "plain": "rakan — beast monarch",
+  "cmds": [
+   "rakan",
+   "beastroar",
+   "fangstorm",
+   "feralroar",
+   "primalregeneration",
+   "clawrend",
+   "savagepounce",
+   "primalrampage"
+  ]
+ },
+ {
+  "title": "sɪʟʟᴀᴅ — ғʀᴏsᴛ ᴍᴏɴᴀʀᴄʜ",
+  "plain": "sillad — frost monarch",
+  "cmds": [
+   "sillad",
+   "frostbind",
+   "glacierspear",
+   "rimeveil",
+   "absolutezero",
+   "frozendomain",
+   "hoarfrostbarrage",
+   "frozenhearteternal"
+  ]
+ },
+ {
+  "title": "ǫᴜᴇʀᴇʜsʜᴀ — ᴘʟᴀɢᴜᴇ ᴍᴏɴᴀʀᴄʜ",
+  "plain": "querehsha — plague monarch",
+  "cmds": [
+   "querehsha",
+   "plaguetouch",
+   "blightcloud",
+   "rottouch",
+   "swarmcall",
+   "venomswarm",
+   "carapace",
+   "pestilence",
+   "hivemind",
+   "swarmofathousandwings",
+   "blackplaguebloom"
+  ]
+ },
+ {
+  "title": "ᴛᴀʀɴᴀᴋ — ɪʀᴏɴ ʙᴏᴅʏ ᴍᴏɴᴀʀᴄʜ",
+  "plain": "tarnak — iron body monarch",
+  "cmds": [
+   "tarnak",
+   "ironwill",
+   "adamantskin",
+   "titanfist",
+   "ironcharge",
+   "unbreakable",
+   "fortressslam",
+   "fortressofironwill"
+  ]
+ },
+ {
+  "title": "ʏᴏɢᴜᴍᴜɴᴛ — ᴍᴏɴᴀʀᴄʜ ᴏғ ᴛʀᴀɴsғɪɢᴜʀᴀᴛɪᴏɴ",
+  "plain": "yogumunt — monarch of transfiguration",
+  "cmds": [
+   "yogumunt",
+   "transfigure",
+   "shapeshift",
+   "mimicstrike",
+   "dimensionrift",
+   "falsefaces",
+   "spacefold",
+   "thousandfaces"
+  ]
+ },
+ {
+  "title": "ʙᴀʀᴀɴ — ᴡʜɪᴛᴇ ғʟᴀᴍᴇ ᴍᴏɴᴀʀᴄʜ",
+  "plain": "baran — white flame monarch",
+  "cmds": [
+   "baran",
+   "whiteflame",
+   "paleinferno",
+   "flamelash",
+   "lightningbrand",
+   "emberguard",
+   "ashstorm",
+   "whiteflamecataclysm"
+  ]
+ },
+ {
+  "title": "ᴀsʜʙᴏʀɴ — ᴍᴏɴᴀʀᴄʜ ᴏғ ᴅᴇᴀᴛʜ — sʜᴀᴅᴏᴡ ᴍᴏɴᴀʀᴄʜ",
+  "plain": "ashborn — monarch of death — shadow monarch",
+  "cmds": [
+   "ashborn",
+   "arise",
+   "shadowextraction",
+   "umbralbarrage",
+   "daggerrush",
+   "domainofthemonarch",
+   "sovereignsrule",
+   "armyofthedead"
+  ]
+ },
+ {
+  "title": "ᴀɴᴛᴀʀᴇs — ᴍᴏɴᴀʀᴄʜ ᴏғ ᴅᴇsᴛʀᴜᴄᴛɪᴏɴ — ᴅʀᴀɢᴏɴ ᴍᴏɴᴀʀᴄʜ",
+  "plain": "antares — monarch of destruction — dragon monarch",
+  "cmds": [
+   "antares",
+   "dragonfear",
+   "dragonscales",
+   "wingstorm",
+   "clawofruin",
+   "annihilationbreath",
+   "extinctionflare",
+   "dragonemperorswrath"
+  ]
+ },
+ {
+  "title": "ʟᴇɢɪᴀ — ᴍᴏɴᴀʀᴄʜ ᴏғ ᴛʜᴇ ʙᴇɢɪɴɴɪɴɢ",
+  "plain": "legia — monarch of the beginning",
+  "cmds": [
+   "legia",
+   "genesiscall",
+   "primordialforge",
+   "originrift",
+   "firstcreation",
+   "genesisdomain",
+   "beginningsfall",
+   "worldsbeginning"
+  ]
+ },
+ {
+  "title": "sᴇʀᴀᴘʜɪᴇʟ — ᴀɴɢᴇʟ ᴍᴏɴᴀʀᴄʜ",
+  "plain": "seraphiel — angel monarch",
+  "cmds": [
+   "angel",
+   "halolance",
+   "wingveil",
+   "seraphicflight",
+   "choiroflight",
+   "holybinding",
+   "featherstorm",
+   "heavensdescent"
+  ]
+ },
+ {
+  "title": "ʜᴀʀʙɪɴɢᴇʀ sʏsᴛᴇᴍ",
+  "plain": "harbinger system",
+  "cmds": [
+   "harbinger",
+   "harbingers",
+   "harbingerinfo",
+   "harbingerskills",
+   "harbingerlearn",
+   "harbingerpassives",
+   "harbingerultimate",
+   "harbingerstatus",
+   "harbingerpower",
+   "harbingerrank"
+  ]
+ },
+ {
+  "title": "ʜᴀʀʙɪɴɢᴇʀ ᴏғ ᴅᴇᴀᴛʜ — ʀᴇᴀᴘᴇʀ ᴏғ ғɪɴᴀʟ ʜᴏᴜʀs",
+  "plain": "harbinger of death — reaper of final hours",
+  "cmds": [
+   "requiemofdeath",
+   "soulrend",
+   "finaljudgment",
+   "deathscythe",
+   "gravechill",
+   "reapersrequiem"
+  ]
+ },
+ {
+  "title": "ʜᴀʀʙɪɴɢᴇʀ ᴏғ ʟɪɢʜᴛ — ʜᴇʀᴀʟᴅ ᴏғ ᴛʜᴇ ʀᴀᴅɪᴀɴᴛ ᴅᴀᴡɴ",
+  "plain": "harbinger of light — herald of the radiant dawn",
+  "cmds": [
+   "radiantflare",
+   "lightpiercer",
+   "dawnshield",
+   "judgmentoflight",
+   "mendingdawn",
+   "sunriseverdict"
+  ]
+ },
+ {
+  "title": "ʜᴀʀʙɪɴɢᴇʀ ᴏғ ᴀɴɢᴇʟs — ʜᴇʀᴀʟᴅ ᴏғ ᴛʜᴇ ᴡʜɪᴛᴇ ᴡɪɴɢs",
+  "plain": "harbinger of angels — herald of the white wings",
+  "cmds": [
+   "wingguard",
+   "radiantfeather",
+   "guardianshymn",
+   "skydive",
+   "sacredsnare",
+   "hostofheaven"
+  ]
+ },
+ {
+  "title": "ʜᴀʀʙɪɴɢᴇʀ ᴏғ ᴘᴇᴀᴄᴇ — ᴋᴇᴇᴘᴇʀ ᴏғ ᴛʜᴇ ᴛʀᴜᴄᴇ",
+  "plain": "harbinger of peace — keeper of the truce",
+  "cmds": [
+   "sanctuarycalm",
+   "pacify",
+   "aegisofpeace",
+   "eternaltruce",
+   "gentlereprimand",
+   "concordofthedawn"
+  ]
+ },
+ {
+  "title": "ʜᴀʀʙɪɴɢᴇʀ ᴏғ ᴛʀᴀɴǫᴜɪʟɪᴛʏ — ᴡᴀʀᴅᴇɴ ᴏғ ᴛʜᴇ sᴛɪʟʟ ᴡᴀᴛᴇʀ",
+  "plain": "harbinger of tranquility — warden of the still water",
+  "cmds": [
+   "stillwater",
+   "veilofserenity",
+   "gentlecurrent",
+   "silentrest",
+   "riptideserenity",
+   "floodoftheunmoving"
+  ]
+ },
+ {
+  "title": "ʜᴀʀʙɪɴɢᴇʀ ᴏғ ᴅᴀʀᴋɴᴇss — ᴠᴇɪʟʙᴇᴀʀᴇʀ ᴏғ ᴛʜᴇ ᴇᴄʟɪᴘsᴇ",
+  "plain": "harbinger of darkness — veilbearer of the eclipse",
+  "cmds": [
+   "nightveil",
+   "umbralbind",
+   "abyssalstep",
+   "eclipsefall",
+   "duskrend",
+   "totaleclipse"
+  ]
+ },
+ {
+  "title": "ʜᴀʀʙɪɴɢᴇʀ ᴏғ ᴄʜᴀᴏs — ʜᴇʀᴀʟᴅ ᴏғ ᴜɴᴍᴀᴋɪɴɢ",
+  "plain": "harbinger of chaos — herald of unmaking",
+  "cmds": [
+   "chaosrift",
+   "entropywave",
+   "fractalstorm",
+   "pandemonium",
+   "wildlaw",
+   "primordialrupture"
+  ]
+ },
+ {
+  "title": "ᴍᴇssᴇɴɢᴇʀ sᴜᴘʀᴇᴍᴀᴄʏ sʏsᴛᴇᴍ",
+  "plain": "messenger supremacy system",
+  "cmds": [
+   "messenger",
+   "messengers",
+   "messengerinfo",
+   "messengerskills",
+   "messengerlearn",
+   "messengerpassives",
+   "messengerultimate",
+   "messengerstatus",
+   "messengerpower",
+   "messengerrank",
+   "messengerpath",
+   "messengerduel",
+   "messengerannounce"
+  ]
+ },
+ {
+  "title": "ᴅɪᴠɪɴᴇ ᴍᴇssᴇɴɢᴇʀ — ᴠᴏɪᴄᴇ ᴏғ ᴛʜᴇ ʜɪɢʜᴇʀ ʟᴀᴡ",
+  "plain": "divine messenger — voice of the higher law",
+  "cmds": [
+   "divineflare",
+   "heavensedict",
+   "celestialjudgment",
+   "seraphicshield",
+   "divinecataclysm",
+   "verdictofheavens"
+  ]
+ },
+ {
+  "title": "ᴘʀɪᴍᴏʀᴅɪᴀʟ ᴍᴇssᴇɴɢᴇʀ — ʜᴇɪʀ ᴏғ ᴛʜᴇ ᴏʟᴅᴇsᴛ ᴘᴏᴡᴇʀs",
+  "plain": "primordial messenger — heir of the oldest powers",
+  "cmds": [
+   "originpulse",
+   "ancientawakening",
+   "primordialanvil",
+   "firstdawn",
+   "eternalgenesis",
+   "worldbeforeworlds"
+  ]
+ },
+ {
+  "title": "ᴀʙʏssᴀʟ ᴍᴇssᴇɴɢᴇʀ — ʜᴇʀᴀʟᴅ ᴏғ ᴛʜᴇ ғᴏʀʙɪᴅᴅᴇɴ ᴅᴇᴇᴘ",
+  "plain": "abyssal messenger — herald of the forbidden deep",
+  "cmds": [
+   "abyssgrasp",
+   "voidrend",
+   "blackstarfall",
+   "abysswalk",
+   "abyssalannihilation",
+   "abyssalsovereignty"
+  ]
+ },
+ {
+  "title": "ᴄᴇʟᴇsᴛɪᴀʟ ᴍᴇssᴇɴɢᴇʀ — ᴡᴀʏғɪɴᴅᴇʀ ᴏғ ᴛʜᴇ ʜᴇᴀᴠᴇɴs",
+  "plain": "celestial messenger — wayfinder of the heavens",
+  "cmds": [
+   "starlance",
+   "astralshift",
+   "dimensionfold",
+   "nebularift",
+   "cosmicconvergence",
+   "skyfallofaeons"
+  ]
+ },
+ {
+  "title": "ᴇᴛᴇʀɴᴀʟ ᴍᴇssᴇɴɢᴇʀ — ᴋᴇᴇᴘᴇʀ ᴏғ ᴇɴᴅʟᴇss ʜᴏᴜʀs",
+  "plain": "eternal messenger — keeper of endless hours",
+  "cmds": [
+   "chronobreak",
+   "timelessguard",
+   "agecollapse",
+   "eternityveil",
+   "eternalparadox",
+   "endlesscycle"
+  ]
+ },
+ {
+  "title": "ʜᴏɴᴏᴜʀᴇᴅ ᴏɴᴇ sʏsᴛᴇᴍ",
+  "plain": "honoured one system",
+  "cmds": [
+   "honouredone",
+   "honouredones",
+   "honouredskills",
+   "honouredlearn",
+   "honouredstatus",
+   "honouredpower",
+   "honouredpassives",
+   "honouredrank",
+   "honouredinfo",
+   "honouredskill"
+  ]
+ },
+ {
+  "title": "ʀᴜʟᴇʀ sʏsᴛᴇᴍ",
+  "plain": "ruler system",
+  "cmds": [
+   "ruler",
+   "rulers",
+   "rulerinfo",
+   "rulerskills",
+   "rulerlearn",
+   "rulerpassives",
+   "rulerultimate",
+   "rulerstatus",
+   "rulerpower",
+   "rulerrank"
+  ]
+ },
+ {
+  "title": "ʀᴜʟᴇʀ ᴏғ ʟɪɢʜᴛ — sᴏᴠᴇʀᴇɪɢɴ ᴏғ ᴛʜᴇ ʀᴀᴅɪᴀɴᴄᴇ",
+  "plain": "ruler of light — sovereign of the radiance",
+  "cmds": [
+   "radiance",
+   "holyradiance",
+   "sunlance",
+   "mendinglight",
+   "rainofthephantomlight",
+   "dawnofjudgment"
+  ]
+ },
+ {
+  "title": "ʀᴜʟᴇʀ ᴏғ ʜᴀʀᴠᴇsᴛ — sᴏᴠᴇʀᴇɪɢɴ ᴏғ ᴛʜᴇ ʙᴏᴜɴᴛʏ",
+  "plain": "ruler of harvest — sovereign of the bounty",
+  "cmds": [
+   "bountyharvest",
+   "bountifulreap",
+   "thornfield",
+   "richsoil",
+   "harvestofruin",
+   "grandharvest"
+  ]
+ },
+ {
+  "title": "ʀᴜʟᴇʀ ᴏғ ᴛɪᴍᴇ — sᴏᴠᴇʀᴇɪɢɴ ᴏғ ᴛʜᴇ ʜᴏᴜʀs",
+  "plain": "ruler of time — sovereign of the hours",
+  "cmds": [
+   "timestop",
+   "rewind",
+   "haste",
+   "temporalshear",
+   "chronoscollapse",
+   "timeunbound"
+  ]
+ },
+ {
+  "title": "ʀᴜʟᴇʀ ᴏғ ɢʀᴀᴠɪᴛʏ — sᴏᴠᴇʀᴇɪɢɴ ᴏғ ᴛʜᴇ ᴡᴇɪɢʜᴛ",
+  "plain": "ruler of gravity — sovereign of the weight",
+  "cmds": [
+   "gravitycrush",
+   "gravitywell",
+   "crushingweight",
+   "weightless",
+   "singularitycrush",
+   "eventhorizon"
+  ]
+ },
+ {
+  "title": "ʀᴜʟᴇʀ ᴏғ ᴛɪᴅᴇ — sᴏᴠᴇʀᴇɪɢɴ ᴏғ ᴛʜᴇ ᴅᴇᴇᴘ",
+  "plain": "ruler of tide — sovereign of the deep",
+  "cmds": [
+   "tidecall",
+   "tidalwave",
+   "healingspring",
+   "undertow",
+   "tsunamiofthedeep",
+   "abyssaltide"
+  ]
+ },
+ {
+  "title": "ʀᴜʟᴇʀ ᴏғ ᴛʜᴜɴᴅᴇʀ — sᴏᴠᴇʀᴇɪɢɴ ᴏғ ᴛʜᴇ sᴛᴏʀᴍ",
+  "plain": "ruler of thunder — sovereign of the storm",
+  "cmds": [
+   "thunderfall",
+   "chainstorm",
+   "staticfield",
+   "stormsurge",
+   "heavensthunderfall",
+   "skybreakingthunder"
+  ]
+ },
+ {
+  "title": "ʀᴜʟᴇʀ ᴏғ sɪʟᴇɴᴄᴇ — sᴏᴠᴇʀᴇɪɢɴ ᴏғ ᴛʜᴇ ʜᴜsʜ",
+  "plain": "ruler of silence — sovereign of the hush",
+  "cmds": [
+   "hush",
+   "voidstep",
+   "absolutesilence",
+   "mutedpulse",
+   "unspokenverdict",
+   "endofsound"
+  ]
+ },
+ {
+  "title": "ʀᴜʟᴇʀ ᴏғ ᴅᴇᴀᴛʜ — sᴏᴠᴇʀᴇɪɢɴ ᴏғ ʟᴀsᴛ ʙʀᴇᴀᴛʜ",
+  "plain": "ruler of death — sovereign of last breath",
+  "cmds": [
+   "deathgrip",
+   "reapertouch",
+   "gravecall",
+   "lastbreath",
+   "reapersfinalhour"
+  ]
+ },
+ {
+  "title": "ʀᴜʟᴇʀ ᴏғ ᴅʀᴇᴀᴍs — sᴏᴠᴇʀᴇɪɢɴ ᴏғ ᴛʜᴇ sʟᴇᴇᴘɪɴɢ",
+  "plain": "ruler of dreams — sovereign of the sleeping",
+  "cmds": [
+   "dreamveil",
+   "nightmare",
+   "lullaby",
+   "eternalnightmare"
+  ]
+ },
+ {
+  "title": "ᴀᴡᴀᴋᴇɴɪɴɢ ᴀɴᴅ ᴇᴠᴏʟᴜᴛɪᴏɴ",
+  "plain": "awakening and evolution",
+  "cmds": [
+   "awaken",
+   "monarchawaken",
+   "monarchevolution",
+   "harbingerawaken",
+   "harbingerevolution",
+   "messengerawaken",
+   "messengerevolution",
+   "messengerdomain",
+   "honouredawaken",
+   "honoureddomain",
+   "honouredevolution",
+   "rulerawaken",
+   "rulerevolution"
+  ]
+ },
+ {
+  "title": "ᴍɪssɪᴏɴs ᴀɴᴅ ǫᴜᴇsᴛs",
+  "plain": "missions and quests",
+  "cmds": [
+   "quests",
+   "dailyquest",
+   "monarchmissions",
+   "monarchclaim",
+   "harbingermissions",
+   "harbingerclaim",
+   "messengermissions",
+   "messengerclaim",
+   "honouredmissions",
+   "honouredclaim",
+   "rulermissions",
+   "rulerclaim"
+  ]
+ },
+ {
+  "title": "ᴀᴅᴍɪɴɪsᴛʀᴀᴛɪᴏɴ",
+  "plain": "administration",
+  "cmds": [
+   "tagall",
+   "everyone",
+   "hidetag",
+   "mute",
+   "unmute",
+   "kick",
+   "add",
+   "promote",
+   "gdemote",
+   "open",
+   "close",
+   "glink",
+   "infogc",
+   "warn",
+   "warnings",
+   "antilink",
+   "welcome",
+   "setwelcome",
+   "stopannounce",
+   "regannounce"
+  ]
+ },
+ {
+  "title": "ᴄʀᴇᴀᴛᴏʀ ᴄᴏᴍᴍᴀɴᴅs",
+  "plain": "creator commands",
+  "cmds": [
+   "setmonarch",
+   "setruler",
+   "setharbinger",
+   "setmessenger",
+   "sethonoured",
+   "removemonarch",
+   "removeruler",
+   "removeharbinger",
+   "removemessenger",
+   "removehonoured",
+   "messengergrant",
+   "messengerrevoke",
+   "honouredmode",
+   "titlelog",
+   "addarmy",
+   "races",
+   "giveall",
+   "setall",
+   "appoint",
+   "demote",
+   "status",
+   "setrace",
+   "setclass",
+   "setpathway",
+   "grantskill",
+   "revokeskill",
+   "givebtg",
+   "grant",
+   "revoke",
+   "pathreset",
+   "setmarshal",
+   "setqueen",
+   "setelite",
+   "sethonored",
+   "setgrandmarshal",
+   "removequeen",
+   "dismissmarshal",
+   "exile",
+   "pardon",
+   "ban",
+   "unban",
+   "revive",
+   "addxp",
+   "addmoney",
+   "setlevel",
+   "grantpower",
+   "heal",
+   "godmode",
+   "removexp",
+   "removeyul",
+   "mod",
+   "unmod",
+   "modlist",
+   "announce",
+   "broadcast",
+   "saveall",
+   "dbstatus",
+   "backup",
+   "resetworld",
+   "shutdown",
+   "control",
+   "monitor",
+   "grantmana",
+   "possesslog",
+   "approve",
+   "out"
+  ]
+ },
+ {
+  "title": "ʀᴇᴘʟʏ ᴡɪᴛʜ ᴀ ɴᴜᴍʙᴇʀ",
+  "plain": "reply with a number",
+  "cmds": []
+ }
+]
